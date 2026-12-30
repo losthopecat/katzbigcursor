@@ -24,10 +24,18 @@ The DLL is made by someone else and changes the running game. Check that OctoWoW
 
 The included `bigcursor.dll` is by MarcelineVQ, an unmodified copy from [WeirdUtils v0.7.0](https://codeberg.org/MarcelineVQ/WeirdUtils/releases/tag/v0.7.0). The project is archived and no longer developed. Its [source](https://codeberg.org/MarcelineVQ/WeirdUtils/src/branch/main/src/bigcursor/bigcursor.zig) is public, under the [Unlicense](dll/WeirdUtils-LICENSE.txt). It also contains code based on HDE32 by Vyacheslav Patkov, under a [BSD license](dll/HDE32-LICENSE.txt).
 
-To check that your copy matches the original, run this in PowerShell from the game folder:
+To check that your copy matches the original, run one of these from the game folder.
+
+Windows (PowerShell):
 
 ```
 Get-FileHash bigcursor.dll
+```
+
+Linux:
+
+```
+sha256sum bigcursor.dll
 ```
 
 The SHA-256 should be:
