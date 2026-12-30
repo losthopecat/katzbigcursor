@@ -8,9 +8,9 @@ An addon can't resize the cursor on its own, so this needs two parts: this addon
 
 Do this with the game closed.
 
-1. Put this folder in `Interface\AddOns`. It must be named `bigcursor`.
-2. Download `bigcursor.dll` from [WeirdUtils v0.7.0](https://codeberg.org/MarcelineVQ/WeirdUtils/releases/tag/v0.7.0). Put it in the main game folder, next to `WoW.exe` and `VanillaFixes.exe`, not in `AddOns`.
-3. Open `dlls.txt` in that same folder and add this on its own line, with no `#` in front:
+1. Put this folder in `Interface\AddOns`. It must be named `bigcursor`, so if you downloaded the ZIP from GitHub, rename `katzbigcursor-main`.
+2. Open the `dll` folder inside it and copy `bigcursor.dll` to the main game folder, next to `WoW.exe` and `VanillaFixes.exe`. The game won't load it from `AddOns`.
+3. Open `dlls.txt` in the main game folder and add this on its own line, with no `#` in front:
    ```
    bigcursor.dll
    ```
@@ -19,6 +19,24 @@ Do this with the game closed.
 If you already use `weirdutils.dll`, it includes the big cursor. Skip steps 2 and 3.
 
 The DLL is made by someone else and changes the running game. Check that OctoWoW allows it before using it.
+
+## About the DLL
+
+The included `bigcursor.dll` is by MarcelineVQ, an unmodified copy from [WeirdUtils v0.7.0](https://codeberg.org/MarcelineVQ/WeirdUtils/releases/tag/v0.7.0). The project is archived and no longer developed. Its [source](https://codeberg.org/MarcelineVQ/WeirdUtils/src/branch/main/src/bigcursor/bigcursor.zig) is public, under the [Unlicense](dll/WeirdUtils-LICENSE.txt). It also contains code based on HDE32 by Vyacheslav Patkov, under a [BSD license](dll/HDE32-LICENSE.txt).
+
+To check that your copy matches the original, run this in PowerShell from the game folder:
+
+```
+Get-FileHash bigcursor.dll
+```
+
+The SHA-256 should be:
+
+```
+daa85d8e29e5458fd9962f922ba1e2a65ff2ac6cddff1242a2d6240c287a22d8
+```
+
+PowerShell shows it in capitals, which is fine.
 
 ## Use
 
