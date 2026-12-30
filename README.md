@@ -18,7 +18,7 @@ Do this with the game closed.
 
 If you already use `weirdutils.dll`, it includes the big cursor. Skip steps 2 and 3.
 
-The DLL is made by someone else and changes the running game. Check that OctoWoW allows it before using it.
+The DLL is made by someone else and changes the running game. Please use this dll and any other untrusted dll at your own risk.  This also would potentially affect Linux users as well. 
 
 ## About the DLL
 
