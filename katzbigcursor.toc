@@ -1,8 +1,8 @@
 ## Interface: 11200
-## Title: BigCursor
+## Title: katzbigcursor
 ## Notes: Slider that makes the mouse cursor bigger. Requires bigcursor.dll. Type /bigcursor or click the minimap button.
 ## Author: katzie
 ## Version: 1.0
 ## SavedVariables: BigCursorDB
 
-bigcursor.lua
+katzbigcursor.lua

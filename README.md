@@ -1,4 +1,4 @@
-# BigCursor
+# katzbigcursor
 
 A slider that makes the mouse cursor bigger, from 1x to 4x, for OctoWoW and the 1.12 client.
 
@@ -8,7 +8,7 @@ An addon can't resize the cursor on its own, so this needs two parts: this addon
 
 Do this with the game closed.
 
-1. Put this folder in `Interface\AddOns`. It must be named `bigcursor`, so if you downloaded the ZIP from GitHub, rename `katzbigcursor-main`.
+1. Put this folder in `Interface\AddOns`. It must be named `katzbigcursor`, so if you downloaded the ZIP from GitHub, remove `-main` from the end of the name.
 2. Open the `dll` folder inside it and copy `bigcursor.dll` to the main game folder, next to `WoW.exe` and `VanillaFixes.exe`. The game won't load it from `AddOns`.
 3. Open `dlls.txt` in the main game folder and add this on its own line, with no `#` in front:
    ```

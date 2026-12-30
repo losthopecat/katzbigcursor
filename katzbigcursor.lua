@@ -1,4 +1,4 @@
--- BigCursor: a slider for the cursor size, for the 1.12 client.
+-- katzbigcursor: a slider for the cursor size, for the 1.12 client.
 -- An addon can't resize the cursor by itself. bigcursor.dll (WeirdUtils) does
 -- that and adds SetCursorScale/GetCursorScale, which this addon controls.
 
@@ -12,7 +12,7 @@ local refresher = CreateFrame("Frame")
 refresher:Hide()
 
 local function Print(text)
-  DEFAULT_CHAT_FRAME:AddMessage("|cff33ff99BigCursor:|r " .. text)
+  DEFAULT_CHAT_FRAME:AddMessage("|cff33ff99katzbigcursor:|r " .. text)
 end
 
 local function HasDLL()
@@ -87,7 +87,7 @@ local function CreateWindow()
 
   local title = window:CreateFontString(nil, "ARTWORK", "GameFontNormalLarge")
   title:SetPoint("TOP", window, "TOP", 0, -18)
-  title:SetText("BigCursor")
+  title:SetText("katzbigcursor")
   local close = CreateFrame("Button", nil, window, "UIPanelCloseButton")
   close:SetPoint("TOPRIGHT", window, "TOPRIGHT", -6, -6)
   close:SetScript("OnClick", function() window:Hide() end)
@@ -161,7 +161,7 @@ local function CreateMinimapButton()
   button:SetScript("OnClick", ToggleWindow)
   button:SetScript("OnEnter", function()
     GameTooltip:SetOwner(button, "ANCHOR_LEFT")
-    GameTooltip:SetText("BigCursor")
+    GameTooltip:SetText("katzbigcursor")
     GameTooltip:AddLine("Click to change the cursor size. Drag to move.", 1, 1, 1)
     GameTooltip:Show()
   end)
