@@ -54,3 +54,5 @@ Click the minimap button or type `/bigcursor`, then drag the slider. `/bigcursor
 
 - **"bigcursor.dll is not loaded":** check steps 2 to 4. Windows may be hiding the real file name, such as `bigcursor.dll.txt` or `bigcursor(1).dll`. A launcher or antivirus may also have removed the file or the line in `dlls.txt`.
 - **No message:** turn on Hardware Cursor in Video Options.
+
+AI assistance was used to create this.
